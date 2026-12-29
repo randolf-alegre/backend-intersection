@@ -52,7 +52,7 @@ group :development, :test do
   gem "shoulda-matchers"
 end
 
-gem "jwt", "~> 3.3"
+gem "jwt", "~> 3.5"
 
 gem "bcrypt", "~> 3.1"
 
